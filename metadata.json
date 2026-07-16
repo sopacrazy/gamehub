@@ -1,0 +1,6 @@
+{
+  "name": "GameHub",
+  "description": "Uma rede social completa para gamers com feed, comunidades, chat em tempo real e perfis customizados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

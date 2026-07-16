@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Cores Temáticas Gamer */
+  --color-gamer-dark: #0a0b10;
+  --color-gamer-card: #11131e;
+  --color-gamer-muted: #1e2130;
+  --color-neon-purple: #9d4edd;
+  --color-neon-purple-hover: #b5179e;
+  --color-neon-green: #390099; /* custom dark accent or brand color */
+  --color-neon-green-accent: #06d6a0; /* green neon */
+  --color-neon-magenta: #f72585; /* magenta neon */
+}
+
+/* Estilos Globais e Customizações */
+body {
+  background-color: var(--color-gamer-dark);
+  color: #f3f4f6;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Scrollbars Estilo Gamer */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-gamer-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gamer-muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-neon-purple);
+}
+
+/* Efeito Glow Neon */
+.neon-glow-purple {
+  box-shadow: 0 0 10px rgba(157, 78, 221, 0.4);
+}
+
+.neon-glow-green {
+  box-shadow: 0 0 10px rgba(6, 214, 160, 0.4);
+}
+
+/* Animações de Transição de Página */
+.page-fade-enter {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.page-fade-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms ease-out, transform 300ms ease-out;
+}
